@@ -1,0 +1,14 @@
+{
+  "studio": {
+    "name": "Pixel Depths",
+    "city": "Delhi",
+    "phone": "+91 92059 18408",
+    "hours": "11:00 to 20:00, closed on Sundays",
+    "packages": [
+      { "name": "Portrait session", "minutes": 60, "price": 4500, "includes": "one look, 15 edited photos, online gallery" },
+      { "name": "Couple session", "minutes": 90, "price": 7500, "includes": "two looks, 30 edited photos, online gallery" },
+      { "name": "Product shoot", "minutes": 120, "price": 9000, "includes": "up to 20 products, white background, 25 edited photos" }
+    ],
+    "times": ["11:00", "13:00", "15:00", "17:00", "19:00"]
+  }
+}
