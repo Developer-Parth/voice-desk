@@ -1,0 +1,19 @@
+{
+  "name": "voice-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A phone hotline that answers, checks real availability, books the slot and texts the confirmation.",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "express": "^4.21.2",
+    "twilio": "^5.4.0",
+    "ws": "^8.18.0"
+  }
+}
